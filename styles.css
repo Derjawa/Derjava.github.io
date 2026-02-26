@@ -1,0 +1,45 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    margin: 16px;
+}
+
+main {
+    display: flex;
+    margin-top: 96px;
+    
+}
+
+.products-block{
+    display:flex;
+    justify-content: center;
+    gap: 48px 4px;
+    flex-wrap: wrap;
+}
+
+.product-card{
+    display: flex;
+    flex-direction: column;
+
+    background-color: bisque;
+
+    max-width: 1000px;
+    min-width: 500px;
+
+    max-height: 700px;
+    min-height: 350px;
+
+    padding: 8px 0;
+}
+
+.image {
+    flex:1;
+    margin: 0 16px;
+}
+
+.text-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 26px;
+    margin: 0 16px;
+}
